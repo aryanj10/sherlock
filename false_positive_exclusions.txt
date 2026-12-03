@@ -15,9 +15,8 @@ HackerNews
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
-LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -45,5 +44,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
