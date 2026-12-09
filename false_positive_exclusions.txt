@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -11,14 +12,16 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gravatar
 Hashnode
 Hubski
 Instapaper
 Linktree
+LushStories
 ObservableHQ
 Odysee
 PCGamer
+Pychess
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -42,6 +45,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-threads
 xHamster
