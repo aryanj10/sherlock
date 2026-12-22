@@ -9,11 +9,12 @@ Codolio
 Cracked Forum
 Discord.bio
 GaiaOnline
-HackerOne
+GeeksforGeeks
 Hashnode
 Houzz
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
@@ -31,7 +32,6 @@ Shelf
 SlideShare
 Spotify
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
@@ -43,6 +43,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
