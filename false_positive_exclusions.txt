@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -10,6 +11,7 @@ Cracked Forum
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
 Houzz
 Hubski
@@ -18,11 +20,12 @@ Kongregate
 Linktree
 LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 OurDJTalk
 PCGamer
-Pychess
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -46,4 +49,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
